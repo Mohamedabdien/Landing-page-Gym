@@ -1,0 +1,481 @@
+#hero #why-chose-us #membership-form #footer{
+    padding: 80px 25px;
+}
+.container {
+    width: 80%;
+    margin: auto;
+    margin-bottom: 150px;
+}
+img{
+    display: block;
+    width: 80%;
+    margin: auto;
+}
+.hero-content{
+    width: 40%;
+    float: left;
+}
+.hero-img{
+    width: 40%;
+    float: left;
+    text-align: center;
+    padding: 0px 100px;
+
+}
+.hero-img img {
+    border-radius: 30px;
+    padding: 20px;
+    margin-top: 50px;
+}
+.clr-float{
+    clear: both;
+}
+h1{
+    font-family: 'Poppins', sans-serif;
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 75px;
+}
+.start-bt a{
+    border: solid 2px black;
+    border-radius: 10px;
+    color: white;
+    background-color: black;
+    padding: 15px 20px ;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    display: inline-block;
+}
+.hero-content p{
+    margin-bottom: 40px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: #505051;
+    line-height:40px ;
+}
+.start-bt{
+    margin-top: 10px ;
+    margin-right: 30px;
+    margin-bottom: 20px;
+}
+.learn-bt a{
+    border: solid 2px #505051;
+    border-radius: 10px;
+    color: #505051;
+    padding: 15px 20px ;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+/* section 2 */
+
+#why-chose-us , #testimonials  {
+    margin-top: 150px;
+    margin-bottom: 100px;
+}
+#testimonials{
+    padding-bottom: 100px;
+}
+
+.container{
+
+    margin-bottom: 50px;
+    margin: auto;
+    align-items: center;
+}
+.tittle{
+    margin-bottom: 50px;
+    text-align:center ;
+    display: inline-block;
+    margin: auto;
+    
+}
+.tittle h2{
+    font-family: 'Poppins', sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+}
+.tittle p{
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #505051;
+    padding: 0px 150px;
+    margin-bottom: 50px;
+}
+.container{
+    margin-left: 160px;
+    margin-right: 160px;
+    
+}
+
+.card-1{
+    background-color: #dbeafe;
+    border: solid 1px #b6d4fb;
+    border-radius: 10px;
+    text-align: center;
+    float: left;
+    width: 26%;
+    padding: 30px;
+    margin-right: 20px;
+     height: 100%;
+
+}
+
+.blue {
+    width: 85px;
+    height: 85px;
+    background-color: #0055ff;
+    border-radius: 20px;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.white{
+     width: 50px;
+    height: 50px;
+    background-color: white;
+    border-radius: 20px;
+    margin: auto;
+}
+.card-2{
+    background-color: #d0fae5;
+    border: solid 1px #a1f9cd;
+    border-radius: 10px;
+    text-align: center;
+    float: left;
+    width: 26%;
+    padding: 30px;
+    margin-right: 20px;
+     height: 100%;
+
+}
+.green {
+    width: 85px;
+    height: 85px;
+    background-color: #009966;
+    border-radius: 20px;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.white-circle{
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    border-radius: 50%;
+    margin: auto;
+}
+.pirple {
+    width: 85px;
+    height: 85px;
+    background-color: #9810fa;
+    border-radius: 20px;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.card-3{
+    background-color: #f3e8ff;
+    border: solid 1px #e6d0fe;
+    border-radius: 10px;
+    text-align: center;
+    float: left;
+    width: 26%;
+    padding: 30px;
+    height: 100%;
+    padding-bottom: 50px;
+}
+.benefit-cards h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+}
+.benefit-cards p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+}
+.benefit-cards{
+    margin-bottom: 20px;
+    margin: auto;
+    display: flex;
+}
+.image{
+    width: 50%;
+    float: left;
+    margin-right: 30px;
+}
+.content{
+    width: 45%;
+    float: left;
+    margin-left: 30px;
+}
+.more-benefit img{
+    width: 100%;
+    border-radius: 40px;
+    padding: 20px;
+    
+}
+.more-benefit {
+    margin-top: 50px;
+}
+.content h3{
+    font-family: 'Poppins', sans-serif;
+    font-size: 30px;
+    font-weight: 900;
+    margin-top: 0;
+}
+.border{
+    border-left: solid 5px black;
+    padding-left: 10px;
+}
+.content h4{
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+.content p{
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 100;
+}
+#testimonials{
+    background-color: #F9FAFB;
+}
+.w-img{
+    width: 30%;
+    float: left;
+}
+.reviews{
+    padding-top: 20px;
+}
+.reviews img{
+    width:100%;
+    border-radius: 50%;
+}
+.text{
+    text-align: left;
+}
+.pad{
+    padding-left: 20px;
+    float: left;
+}
+ .pad ,.par {
+    text-align: left;
+}
+.text h4 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+}
+.text p , .text-align p{
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: #505051;
+
+}
+.text-align{
+    text-align: center;
+    width: 100%;
+    padding-top: 35px;
+}
+.statistics {
+    margin: auto;
+    border: solid 1px #b3c7f0;
+    margin-top: 100px;
+    background-color: #f1f5f9;
+    border-radius: 20px;
+    /* height: 150px; */
+    text-align: center;
+}
+
+.width{
+    width: 25%;
+}
+.font{
+    font-family: 'Poppins', sans-serif;
+    font-size: 30px;
+    font-weight: 900;
+    color: black;
+    margin-bottom: 5px;
+}
+
+.fname , .lname {
+    float: left;
+    width: 50%;
+}
+
+.fname input , .lname input {
+    width: 95%;
+  height: 60px;
+  border-radius: 10px;
+  border: solid 1px #5d5d5e;
+  margin-top: 10px;
+  margin-bottom: ;
+}
+.form{
+    padding: 50px;
+    margin: auto;
+    background-color: #f5f8fa;
+    border-radius: 10px;
+    border: #f3e8ff solid 1px;
+}
+.cont-form{
+    margin-right: 300px;
+    margin-left: 300px;
+}
+.margin-bt{
+    padding-bottom: 20px;
+}
+
+.email input ,.phone input , .membership select{
+    width: 99%;
+    height: 60px;
+    border-radius: 10px;
+    border: solid 1px #5d5d5e;
+    color: #505051;
+    margin-top: 10px;
+}
+.fitness-goal textarea{
+    width: 99%;
+    height: 60px;
+    border-radius: 10px;
+    border: solid 1px #505051;
+    color: #505051;
+    padding-top: 20px;
+    margin-top: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 10px;
+    color: #505051;
+}
+.form button{
+    padding: 20px;
+    width: 99%;
+    background-color: black;
+    color: #F9FAFB;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 10px;
+
+}
+
+.form label {
+    font-family: 'Poppins', sans-serif;
+    font-size: 25px;
+    font-weight: 500;
+    color: black;
+}
+
+.pargraph{
+    text-align: center;
+    padding-top: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 10px;
+    color: #505051;
+}
+form ::placeholder {
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 10px;
+    color: #505051;
+}
+.con-footer{
+    margin-left: 160px;
+    margin-right: 160px;
+    padding-top: 30px;
+}
+
+.fitcore , .Links , .Info{
+    float: left;
+    width: 30%;
+}
+.fitcore{
+   padding-right : 100px;
+}
+.facebook , .instagram , .Twitter{
+    float: left;
+    padding-left: 20px;
+}
+.white-color{
+    color: white;
+    margin-top: 10px;
+}
+
+.r-color{
+    color: #99a1af;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 200;
+}
+.fit-pad h3{
+    font-family: 'Poppins', sans-serif;
+    font-size: 30px;
+    font-weight: 900;
+    padding-top: 2px;
+    height: 30px;
+}
+.Links h5 , .Info h5{
+     font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 900;
+    padding-bottom: 0px;
+    height: 30px;
+    padding-top: 20px;
+    margin-bottom: 10px;
+}
+.Info h6{
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 900;
+    padding-bottom: 0px;
+    height: 10px;
+    margin-bottom: 30px;
+}
+.mg-bt{
+    margin-bottom: 20px;
+}
+#footer{
+    background-color: #101828;
+    margin-top: 100px;
+    padding-bottom: 100px;
+}
+.privacy{
+    float: left;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    color: #59606d;
+}
+.plinks{
+    float: right;
+}
+.plinks a{
+    margin-right: 15px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: #59606d;
+    display: inline-block;
+    padding-top: 20px;
+}
+a {
+  text-decoration: none;
+}
+.p1 , .p2 , .p3 , .p4 {
+    float: left; 
+    width: 25%;
+}
